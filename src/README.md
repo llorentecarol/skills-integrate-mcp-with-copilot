@@ -5,7 +5,9 @@ A super simple FastAPI application that allows students to view and sign up for 
 ## Features
 
 - View all available extracurricular activities
-- Sign up for activities
+- Token-based login/logout authentication
+- Role-based access control (student, teacher, admin)
+- Protected sign-up/unregister actions with 401/403 responses
 
 ## Getting Started
 
@@ -30,7 +32,17 @@ A super simple FastAPI application that allows students to view and sign up for 
 | Method | Endpoint                                                          | Description                                                         |
 | ------ | ----------------------------------------------------------------- | ------------------------------------------------------------------- |
 | GET    | `/activities`                                                     | Get all activities with their details and current participant count |
-| POST   | `/activities/{activity_name}/signup?email=student@mergington.edu` | Sign up for an activity                                             |
+| POST   | `/auth/login`                                                     | Login and receive a bearer token                                    |
+| GET    | `/auth/me`                                                        | Get current authenticated user                                      |
+| POST   | `/auth/logout`                                                    | Invalidate current bearer token                                     |
+| POST   | `/activities/{activity_name}/signup?email=student@mergington.edu` | Sign up for an activity (requires auth)                             |
+| DELETE | `/activities/{activity_name}/unregister?email=student@...`       | Remove participant (teacher/admin only)                             |
+
+## Demo Credentials
+
+- `student@mergington.edu` / `student123`
+- `teacher@mergington.edu` / `teacher123`
+- `admin@mergington.edu` / `admin123`
 
 ## Data Model
 

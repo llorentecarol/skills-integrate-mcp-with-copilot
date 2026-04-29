@@ -28,6 +28,31 @@ header h1 {
   margin-bottom: 10px;
 }
 
+#auth-container {
+  margin-bottom: 20px;
+}
+
+.secondary-btn {
+  margin-left: 8px;
+  background-color: #455a64;
+}
+
+.secondary-btn:hover {
+  background-color: #37474f;
+}
+
+.info-text {
+  margin-top: 12px;
+  color: #1a237e;
+  font-weight: bold;
+}
+
+.hint-text {
+  margin-top: 6px;
+  color: #666;
+  font-size: 14px;
+}
+
 main {
   display: flex;
   flex-wrap: wrap;

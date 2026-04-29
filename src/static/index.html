@@ -12,6 +12,32 @@
       <h2>Extracurricular Activities</h2>
     </header>
 
+    <section id="auth-container">
+      <h3>Login</h3>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="username">Username:</label>
+          <input
+            type="text"
+            id="username"
+            required
+            placeholder="teacher@mergington.edu"
+          />
+        </div>
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password" required />
+        </div>
+        <button type="submit">Log In</button>
+        <button type="button" id="logout-btn" class="secondary-btn hidden">Log Out</button>
+      </form>
+      <p id="auth-status" class="info-text">Not logged in</p>
+      <p class="hint-text">
+        Demo credentials: student@mergington.edu / student123, teacher@mergington.edu / teacher123,
+        admin@mergington.edu / admin123
+      </p>
+    </section>
+
     <main>
       <section id="activities-container">
         <h3>Available Activities</h3>
